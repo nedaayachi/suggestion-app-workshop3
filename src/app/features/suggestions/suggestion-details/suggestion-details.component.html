@@ -1,0 +1,19 @@
+<div class="details-container" *ngIf="suggestion; else notFound">
+  <h2>Détails de la suggestion</h2>
+  <div class="detail-card">
+    <h3>{{ suggestion.title }}</h3>
+    <p><strong>Description :</strong> {{ suggestion.description }}</p>
+    <p><strong>Catégorie :</strong> {{ suggestion.category }}</p>
+    <p><strong>Date :</strong> {{ suggestion.date | date:'dd/MM/yyyy' }}</p>
+    <p><strong>Statut :</strong> <span class="badge" [ngClass]="suggestion.status">{{ suggestion.status }}</span></p>
+    <p><strong>Likes :</strong> {{ suggestion.nbLikes }}</p>
+  </div>
+  <a routerLink="/suggestions" class="btn-back">&#8592; Retour à la liste</a>
+</div>
+
+<ng-template #notFound>
+  <div class="details-container">
+    <p>Suggestion introuvable.</p>
+    <a routerLink="/suggestions" class="btn-back">&#8592; Retour à la liste</a>
+  </div>
+</ng-template>

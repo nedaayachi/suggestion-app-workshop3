@@ -1,0 +1,40 @@
+.notfound-container {
+  text-align: center;
+  padding: 8rem 2rem;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.notfound-container h2 {
+  font-size: 8rem;
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 2rem;
+  background: linear-gradient(135deg, var(--danger) 0%, var(--secondary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -0.05em;
+}
+
+.notfound-container p {
+  font-size: 1.5rem;
+  color: var(--text-muted);
+  margin-bottom: 3rem;
+  font-weight: 500;
+}
+
+.btn-back {
+  display: inline-flex;
+  padding: 1rem 2rem;
+  background: var(--primary);
+  color: white;
+  border-radius: 1rem;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 10px 15px -3px rgba(99, 102, 241, 0.3);
+  transition: var(--transition-main);
+}
+
+.btn-back:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 25px -5px rgba(99, 102, 241, 0.4);
+}
